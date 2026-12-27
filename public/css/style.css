@@ -90,3 +90,58 @@ h1{font-size:clamp(86px,12vw,174px);line-height:.73;letter-spacing:-.055em;margi
   .hero .hero-subtitle{margin-top:25px;margin-bottom:22px}
   .hero .round-link{margin-top:1px}
 }
+
+/* SEO introduction section */
+.seo-intro {
+  display: grid;
+  grid-template-columns: 1fr 2.1fr;
+  gap: 0;
+  padding-top: 115px;
+  padding-bottom: 125px;
+  border-bottom: 1px solid var(--line);
+}
+
+.seo-content {
+  max-width: 720px;
+}
+
+.seo-content h2 {
+  font-size: clamp(52px, 6.5vw, 88px);
+  line-height: .95;
+  letter-spacing: -.035em;
+  margin: 0 0 38px;
+}
+
+.seo-content h2 em {
+  color: var(--gold);
+}
+
+.seo-content p {
+  max-width: 590px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2.1;
+  margin: 0 0 20px;
+}
+
+@media(max-width:760px) {
+  .seo-intro {
+    display: block;
+    padding-top: 85px;
+    padding-bottom: 90px;
+  }
+
+  .seo-content {
+    margin-top: 45px;
+  }
+
+  .seo-content h2 {
+    font-size: 58px;
+    margin-bottom: 28px;
+  }
+
+  .seo-content p {
+    font-size: 12px;
+    line-height: 2;
+  }
+}
